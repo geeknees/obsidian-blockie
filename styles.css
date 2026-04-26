@@ -1,0 +1,28 @@
+/* ABOUTME: Styles inline wallet blockies in Obsidian editor and reading views. */
+/* ABOUTME: Keeps identicons compact, aligned, and visually distinct from text. */
+.wallet-blockie-widget,
+.wallet-blockie-reading-icon {
+  --wallet-blockie-size: 1rem;
+  display: inline-flex;
+  width: var(--wallet-blockie-size);
+  height: var(--wallet-blockie-size);
+  margin-inline: 0.18em;
+  vertical-align: -0.16em;
+}
+
+.wallet-blockie-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.2em;
+  box-shadow: 0 0 0 1px var(--background-modifier-border);
+  image-rendering: pixelated;
+}
+
+.wallet-blockie-reading-address {
+  white-space: nowrap;
+}
+
+.wallet-blockie-reading-text {
+  font-family: var(--font-monospace);
+}

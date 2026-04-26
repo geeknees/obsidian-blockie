@@ -1,0 +1,9 @@
+{
+  "id": "wallet-blockies",
+  "name": "Wallet Blockies",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Show inline blockie identicons for Ethereum wallet addresses.",
+  "author": "geeknees",
+  "isDesktopOnly": false
+}
